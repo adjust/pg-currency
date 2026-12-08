@@ -131,6 +131,7 @@ VALUES
 ('SEK'),
 ('SGD'),
 ('SHP'),
+('SLE'),
 ('SLL'),
 ('SOS'),
 ('SPL'),

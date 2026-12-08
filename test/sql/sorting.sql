@@ -36,6 +36,7 @@ SELECT * FROM (
   ('SPL'::currency),
   ('SOS'::currency),
   ('SLL'::currency),
+  ('SLE'::currency),
   ('SHP'::currency),
   ('SGD'::currency),
   ('SEK'::currency),

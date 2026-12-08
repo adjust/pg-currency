@@ -145,6 +145,7 @@ typedef unsigned char currency;
 #define SEK 5457227
 #define SGD 5457732
 #define SHP 5458000
+#define SLE 5459013
 #define SLL 5459020
 #define SOS 5459795
 #define SPL 5460044
@@ -348,6 +349,7 @@ enum Currency {
   ZWD_INTERNAL,
   BYN_INTERNAL,
   MRU_INTERNAL,
+  SLE_INTERNAL,
   LAST
 };
 

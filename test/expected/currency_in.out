@@ -772,6 +772,12 @@ SELECT currency_in('SHP');
  SHP
 (1 row)
 
+SELECT currency_in('SLE');
+ currency_in 
+-------------
+ SLE
+(1 row)
+
 SELECT currency_in('SLL');
  currency_in 
 -------------

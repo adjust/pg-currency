@@ -127,6 +127,7 @@ SELECT currency_in('sdg');
 SELECT currency_in('sek');
 SELECT currency_in('sgd');
 SELECT currency_in('shp');
+SELECT currency_in('sle');
 SELECT currency_in('sll');
 SELECT currency_in('sos');
 SELECT currency_in('spl');

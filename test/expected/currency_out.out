@@ -772,6 +772,12 @@ SELECT currency_out('SHP');
  SHP
 (1 row)
 
+SELECT currency_out('SLE');
+ currency_out 
+--------------
+ SLE
+(1 row)
+
 SELECT currency_out('SLL');
  currency_out 
 --------------

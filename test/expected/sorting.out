@@ -36,6 +36,7 @@ SELECT * FROM (
   ('SPL'::currency),
   ('SOS'::currency),
   ('SLL'::currency),
+  ('SLE'::currency),
   ('SHP'::currency),
   ('SGD'::currency),
   ('SEK'::currency),
@@ -298,6 +299,7 @@ ORDER BY c;
  SEK
  SGD
  SHP
+ SLE
  SLL
  SOS
  SPL
@@ -334,5 +336,5 @@ ORDER BY c;
  ZAR
  ZMW
  ZWD
-(165 rows)
+(166 rows)
 
