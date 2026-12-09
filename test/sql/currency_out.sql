@@ -127,6 +127,7 @@ SELECT currency_out('SDG');
 SELECT currency_out('SEK');
 SELECT currency_out('SGD');
 SELECT currency_out('SHP');
+SELECT currency_out('SLE');
 SELECT currency_out('SLL');
 SELECT currency_out('SOS');
 SELECT currency_out('SPL');

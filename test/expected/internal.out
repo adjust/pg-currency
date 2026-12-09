@@ -130,6 +130,7 @@
  SEK |      125
  SGD |      126
  SHP |      127
+ SLE |      166
  SLL |      128
  SOS |      129
  SPL |      130
@@ -166,5 +167,5 @@
  ZAR |      161
  ZMW |      162
  ZWD |      163
-(165 rows)
+(166 rows)
 

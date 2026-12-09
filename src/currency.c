@@ -9,9 +9,9 @@ static currency sort_map[] = { 1,   2,   3,   4,   5,   6,   7,   8,   9,   10, 
                                70,  71,  72,  73,  74,  75,  76,  77,  78,  79,  80,  81,  82,  83,  84,  85,  86,
                                87,  88,  89,  90,  91,  92,  93,  94,  95,  96,  98,  99,  100, 101, 102, 103, 104,
                                105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
-                               122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138,
-                               139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155,
-                               156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 24,  97 };
+                               122, 123, 124, 125, 126, 127, 128, 129, 131, 132, 133, 134, 135, 136, 137, 138, 139,
+                               140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156,
+                               157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 24,  97,  130 };
 
 _Static_assert(LAST == sizeof(sort_map) / sizeof(sort_map[0]) + 1, "sort map size and Currency size should be equal");
 
@@ -159,6 +159,7 @@ Datum currency_in(PG_FUNCTION_ARGS)
         case SEK: PG_RETURN_CURRENCY(SEK_INTERNAL);
         case SGD: PG_RETURN_CURRENCY(SGD_INTERNAL);
         case SHP: PG_RETURN_CURRENCY(SHP_INTERNAL);
+        case SLE: PG_RETURN_CURRENCY(SLE_INTERNAL);
         case SLL: PG_RETURN_CURRENCY(SLL_INTERNAL);
         case SOS: PG_RETURN_CURRENCY(SOS_INTERNAL);
         case SPL: PG_RETURN_CURRENCY(SPL_INTERNAL);
@@ -335,6 +336,7 @@ Datum currency_out(PG_FUNCTION_ARGS)
         case SEK_INTERNAL: key = SEK; break;
         case SGD_INTERNAL: key = SGD; break;
         case SHP_INTERNAL: key = SHP; break;
+        case SLE_INTERNAL: key = SLE; break;
         case SLL_INTERNAL: key = SLL; break;
         case SOS_INTERNAL: key = SOS; break;
         case SPL_INTERNAL: key = SPL; break;

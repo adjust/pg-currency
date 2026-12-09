@@ -130,6 +130,7 @@ SELECT * FROM supported_currencies() c ORDER BY c;
  SEK
  SGD
  SHP
+ SLE
  SLL
  SOS
  SPL
@@ -166,5 +167,5 @@ SELECT * FROM supported_currencies() c ORDER BY c;
  ZAR
  ZMW
  ZWD
-(165 rows)
+(166 rows)
 
