@@ -1,5 +1,5 @@
 # currency extension
 comment = 'Custom PostgreSQL currency type'
-default_version = '0.0.7'
+default_version = '1.0.0'
 relocatable = true
 requires = 'plpgsql'
